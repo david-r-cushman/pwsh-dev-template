@@ -1,5 +1,5 @@
 # Base runtime for the template's development environment.
-FROM mcr.microsoft.com/dotnet/sdk:10.0-noble@sha256:8c6edfb26c85153f236d26efebd9ad349aec403583f343f201ee67838b23658d
+FROM mcr.microsoft.com/dotnet/sdk:10.0-noble@sha256:046c6df62a10abcd536338aeefa0aba0faa63d028f35250e50ef62feb2a034db
 
 ARG POWERSHELL_VERSION=7.6
 ARG PESTER_VERSION=6.0.0
